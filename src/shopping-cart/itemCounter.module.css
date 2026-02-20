@@ -1,0 +1,16 @@
+/* revisar como se importa y usa el css cuando es type module!!!! */
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-Top: 10;
+}
+
+.item-text {
+  width: 150px;
+}
+
+.red {
+  color: red;
+}
